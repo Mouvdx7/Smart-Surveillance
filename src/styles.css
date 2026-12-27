@@ -106,6 +106,7 @@
   body {
     background: var(--color-background);
     background-image: var(--gradient-glow);
+    background-attachment: fixed;
     color: var(--color-foreground);
     font-family: "Inter", system-ui, sans-serif;
     overscroll-behavior-y: none;

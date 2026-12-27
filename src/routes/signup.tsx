@@ -27,13 +27,7 @@ function SignupPage() {
   return (
     <div className="relative flex min-h-screen flex-col px-5 py-6">
       <div className="pointer-events-none absolute inset-0 -z-10">
-        <div
-          className="absolute -top-32 start-1/2 h-[400px] w-[400px] -translate-x-1/2"
-          style={{
-            background:
-              "radial-gradient(circle, color-mix(in oklch, var(--primary) 20%, transparent) 0%, transparent 70%)",
-          }}
-        />
+        <div className="absolute -top-32 start-1/2 h-[400px] w-[400px] -translate-x-1/2 rounded-full bg-primary/20 blur-3xl" />
       </div>
 
       <header className="flex items-center justify-between">

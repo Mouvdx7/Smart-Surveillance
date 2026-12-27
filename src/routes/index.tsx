@@ -37,20 +37,8 @@ function Landing() {
     <div className="relative min-h-screen">
       {/* Glowing backdrop */}
       <div className="pointer-events-none absolute inset-0 -z-10">
-        <div
-          className="absolute -top-40 -end-40 h-[500px] w-[500px]"
-          style={{
-            background:
-              "radial-gradient(circle, color-mix(in oklch, var(--primary) 20%, transparent) 0%, transparent 70%)",
-          }}
-        />
-        <div
-          className="absolute -bottom-40 -start-40 h-[500px] w-[500px]"
-          style={{
-            background:
-              "radial-gradient(circle, color-mix(in oklch, var(--primary) 10%, transparent) 0%, transparent 70%)",
-          }}
-        />
+        <div className="absolute -top-40 -end-40 h-[500px] w-[500px] rounded-full bg-primary/20 blur-3xl" />
+        <div className="absolute -bottom-40 -start-40 h-[500px] w-[500px] rounded-full bg-primary/10 blur-3xl" />
       </div>
 
       {/* Header */}
@@ -158,13 +146,7 @@ function Landing() {
               </div>
             </div>
           </div>
-          <div
-            className="absolute inset-x-10 -bottom-8 h-16"
-            style={{
-              background:
-                "radial-gradient(ellipse at center, color-mix(in oklch, var(--primary) 30%, transparent) 0%, transparent 70%)",
-            }}
-          />
+          <div className="absolute inset-x-10 -bottom-8 h-16 rounded-[3rem] bg-primary/30 blur-2xl" />
         </motion.div>
       </section>
 
